@@ -1,0 +1,12 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / Vite optional local artifacts
+node_modules/
+.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

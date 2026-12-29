@@ -1,0 +1,17 @@
+{
+  "name": "quickdrive-3d",
+  "version": "1.0.0",
+  "description": "High-speed 3D arcade deterministic traffic-dodging racing game inspired by Quickdrive",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "py:build": "python tools/build_ts.py",
+    "py:serve": "python server.py"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
